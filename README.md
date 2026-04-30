@@ -53,6 +53,8 @@ The source dataset is [`data_set/OnlineRetail.csv`](data_set/OnlineRetail.csv), 
 ## Power BI Dashboard Preview
 ![Dashboard Overview](screenshots/dashboard_overview.png)
 
+[View Full Dashboard (PDF)](retail_analytics_dashboard.pdf)
+
 The Power BI dashboard brings the exported PySpark outputs into a business-facing view for tracking performance and exploring patterns across products, customers, locations, and flagged transactions.
 
 ## Key Insights
