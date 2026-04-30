@@ -53,7 +53,7 @@ The source dataset is [`data_set/OnlineRetail.csv`](data_set/OnlineRetail.csv), 
 ## Power BI Dashboard Preview
 ![Dashboard Overview](screenshots/dashboard_overview.png)
 
-[View Full Dashboard (PDF)](retail_analytics_dashboard.pdf)
+[View Full Dashboard (PDF)](dashboard/retail_analytics_dashboard.pdf)
 
 The Power BI dashboard brings the exported PySpark outputs into a business-facing view for tracking performance and exploring patterns across products, customers, locations, and flagged transactions.
 
@@ -103,7 +103,7 @@ onlineRetail/
    ```bash
    jupyter notebook
    ```
-6. Open [`retail_big_data_analytics_pyspark.ipynb`](retail_big_data_analytics_pyspark.ipynb) and run the notebook cells in order.
+6. Open [`retail_big_data_analytics_pyspark.ipynb`](notebook/retail_big_data_analytics_pyspark.ipynb) and run the notebook cells in order.
 7. Review the generated CSV files in [`outputs/`](outputs/) and connect them to Power BI.
 
 ## Future Improvements
